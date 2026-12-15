@@ -573,3 +573,221 @@ a:focus-visible {
     grid-template-columns: 1fr;
   }
 }
+/* =================================
+   PURUXI / GALACTIC ATMOSPHERE
+   Visual update 01
+================================= */
+
+:root {
+  --bg: #05050b;
+  --surface: rgba(15, 13, 29, 0.78);
+  --text: #f0edf8;
+  --muted: #aaa4bd;
+  --accent: #c49aff;
+}
+
+/* Deep space background */
+
+html {
+  scroll-behavior: smooth;
+  background: #05050b;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 15% 15%,
+      rgba(65, 35, 115, 0.28), transparent 38%),
+    radial-gradient(ellipse at 85% 38%,
+      rgba(27, 49, 112, 0.22), transparent 40%),
+    radial-gradient(ellipse at 50% 85%,
+      rgba(93, 30, 94, 0.16), transparent 42%),
+    #05050b;
+  color: var(--text);
+  position: relative;
+  isolation: isolate;
+}
+
+/* Star field */
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.7;
+  background-image:
+    radial-gradient(1px 1px at 12% 18%, #fff 98%, transparent),
+    radial-gradient(1px 1px at 34% 72%, #d8caff 98%, transparent),
+    radial-gradient(2px 2px at 76% 24%, #fff 98%, transparent),
+    radial-gradient(1px 1px at 88% 81%, #d9c8ff 98%, transparent),
+    radial-gradient(1px 1px at 58% 48%, #fff 98%, transparent),
+    radial-gradient(2px 2px at 21% 91%, #bca5ff 98%, transparent),
+    radial-gradient(1px 1px at 68% 89%, #fff 98%, transparent),
+    radial-gradient(1px 1px at 45% 12%, #fff 98%, transparent);
+  background-size:
+    310px 310px,
+    390px 390px,
+    470px 470px,
+    350px 350px,
+    420px 420px,
+    500px 500px,
+    280px 280px,
+    370px 370px;
+}
+
+/* Soft nebula glow */
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: -20%;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.55;
+  filter: blur(65px);
+  background:
+    radial-gradient(ellipse at 20% 35%,
+      rgba(101, 48, 170, 0.17), transparent 34%),
+    radial-gradient(ellipse at 75% 65%,
+      rgba(40, 76, 170, 0.16), transparent 36%),
+    radial-gradient(ellipse at 55% 15%,
+      rgba(172, 65, 145, 0.10), transparent 30%);
+}
+
+/* Navigation */
+
+.site-header {
+  background: rgba(5, 5, 11, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(195, 164, 255, 0.13);
+}
+
+.logo {
+  letter-spacing: 0.12em;
+}
+
+.logo span {
+  color: #c49aff;
+}
+
+.site-header nav a,
+.site-header .bag {
+  transition: color 0.25s ease, opacity 0.25s ease;
+}
+
+.site-header nav a:hover,
+.site-header .bag:hover {
+  color: #d3b5ff;
+}
+
+/* Main introduction */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 72% 45%,
+      rgba(99, 55, 160, 0.13), transparent 42%);
+}
+
+.hero h1 {
+  text-shadow: 0 0 35px rgba(167, 118, 255, 0.15);
+}
+
+.hero h1 span {
+  color: #c49aff;
+}
+
+.eyebrow {
+  color: #c5a5f5;
+  letter-spacing: 0.2em;
+}
+
+.hero-mark {
+  color: rgba(190, 155, 255, 0.12);
+  text-shadow: 0 0 50px rgba(151, 94, 255, 0.18);
+}
+
+/* Links and buttons */
+
+.main-link {
+  border-color: rgba(196, 154, 255, 0.55);
+  transition: all 0.3s ease;
+}
+
+.main-link:hover {
+  background: rgba(196, 154, 255, 0.13);
+  border-color: #c49aff;
+  box-shadow: 0 0 25px rgba(160, 105, 255, 0.18);
+}
+
+/* Shop */
+
+.shop-section {
+  background: linear-gradient(
+    180deg,
+    rgba(5, 5, 11, 0.05),
+    rgba(12, 10, 23, 0.52)
+  );
+}
+
+.product-grid {
+  gap: 22px;
+}
+
+.product-card {
+  background: rgba(17, 14, 30, 0.68);
+  border: 1px solid rgba(190, 160, 255, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: transform 0.3s ease, border-color 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(196, 154, 255, 0.48);
+  box-shadow: 0 12px 40px rgba(69, 35, 120, 0.2);
+}
+
+.coming-soon {
+  color: #b9a7d7;
+  letter-spacing: 0.16em;
+}
+
+/* About */
+
+.about-section {
+  background:
+    radial-gradient(ellipse at 50% 50%,
+      rgba(81, 49, 125, 0.16), transparent 65%);
+  border-top: 1px solid rgba(196, 154, 255, 0.12);
+}
+
+.about-section h2 {
+  text-shadow: 0 0 30px rgba(166, 120, 255, 0.13);
+}
+
+/* Footer */
+
+footer {
+  background: rgba(4, 4, 9, 0.8);
+  border-top: 1px solid rgba(196, 154, 255, 0.15);
+}
+
+footer a:hover {
+  color: #c49aff;
+}
+
+/* Keep the shopping cart above decorative layers */
+
+.cart-overlay {
+  z-index: 1000;
+}
+
+.cart-panel {
+  z-index: 1001;
+}
+
